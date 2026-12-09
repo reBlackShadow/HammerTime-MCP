@@ -35,13 +35,9 @@ For now, HammerTime-MCP works best as a map-making assistant: it can speed up yo
 
 ## Watch HammerTimeMCP in action:
 
-<p align="center" width="100%">
-  <a href="media/Hallway-Demo.mp4">Hallway demo</a>
-</p>
+https://github.com/user-attachments/assets/f3827ce0-34a7-4082-8417-7ab9bda44245
 
-<p align="center" width="100%">
-  <a href="media/HallwayDemo2.mp4">Second hallway demo</a>
-</p>
+https://github.com/user-attachments/assets/07ef9b18-1418-472b-bf1d-8fd5203086b1
 
 ## Project Layout
 
