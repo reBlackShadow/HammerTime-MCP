@@ -1,4 +1,4 @@
-![Shot_1](https://github.com/BlackShadow/HammerTime-MCP/blob/main/media/Banner.png)
+![Shot_1](media/Banner.png)
 
 # HammerTimeMCP
 
@@ -36,17 +36,11 @@ For now, HammerTime-MCP works best as a map-making assistant: it can speed up yo
 ## Watch HammerTimeMCP in action:
 
 <p align="center" width="100%">
-  <video src="https://github.com/user-attachments/assets/4f1c94d2-e8ef-44ea-bfdd-0a167e87c762"
-         width="50%"
-         controls>
-  </video>
+  <a href="media/Hallway-Demo.mp4">Hallway demo</a>
 </p>
 
 <p align="center" width="100%">
-  <video src="https://github.com/user-attachments/assets/723d19f9-5b55-486d-8ac6-8b6bfcd17a6f"
-         width="50%"
-         controls>
-  </video>
+  <a href="media/HallwayDemo2.mp4">Second hallway demo</a>
 </p>
 
 ## Project Layout
@@ -55,7 +49,6 @@ For now, HammerTime-MCP works best as a map-making assistant: it can speed up yo
 HammerTime.Mcp.Cli\       MCP stdio server and installer commands
 HammerTime.Mcp.Plugin\    HammerTime editor plugin and named-pipe bridge
 HammerTime.Mcp.Shared\    Shared protocol, DTOs, config, and tool catalog
-HammerTime.Mcp.Tests\     MSTest coverage for bridge/tool metadata
 MCP-Install\              Generated install bundle
 ```
 
@@ -69,20 +62,20 @@ MCP-Install\              Generated install bundle
 ## Build
 
 ```powershell
-dotnet build .\HammerTime.MCP.sln -c Debug /p:Platform="Any CPU"
+dotnet build .\MCP\HammerTime.MCP.sln -c Debug /p:Platform="Any CPU"
 ```
 
-This refreshes the install bundle under `MCP-Install\Server` and `MCP-Install\Plugin`.
+This refreshes the install bundle under `MCP\MCP-Install\Server` and `MCP\MCP-Install\Plugin`.
 
 If HammerTime is in a custom location, pass its editor output path:
 
 ```powershell
-dotnet build .\HammerTime.MCP.sln -c Debug /p:Platform="Any CPU" /p:HammerTimeEditorOutput="C:\Path\To\HammertimeEditor\"
+dotnet build .\MCP\HammerTime.MCP.sln -c Debug /p:Platform="Any CPU" /p:HammerTimeEditorOutput="C:\Path\To\HammertimeEditor\"
 ```
 
 ## Installation & Usage
 
-Download the zip file in Releases
+Download the x64 or x86 installer ZIP for your HammerTime build from the [Releases](https://github.com/reBlackShadow/HammerTime-MCP/releases) page.
 
 Extract the release archive and run the bundled installer from that directory:
 
@@ -122,12 +115,6 @@ For diagnostics:
 
 ```powershell
 .\Server\hammertime-mcp.exe doctor
-```
-
-Run tests:
-
-```powershell
-dotnet test .\HammerTime.MCP.sln -c Debug /p:Platform="Any CPU"
 ```
 
 ## Notes
